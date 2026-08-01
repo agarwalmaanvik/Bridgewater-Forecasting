@@ -1,0 +1,5 @@
+signal_id,source_document,signal_category,metric_name,metric_value,metric_unit,geopolitical_impact
+SIG-1301,model-parameters.csv,Physical Accumulation,Sovereign Hoarding Velocity,185.0,tonnes_per_year,positive_driver
+SIG-1302,model-parameters.csv,Reserve Allocation,Safety Threshold Gap,1.15,percentage,positive_driver
+SIG-1303,model-parameters.csv,Financial Inertia,US Treasury Holdings Dampener,859.05,usd_billions,negative_friction
+SIG-1304,model-parameters.csv,Regulatory Control,Retail Paper Trap Index,88.54,index,positive_driver

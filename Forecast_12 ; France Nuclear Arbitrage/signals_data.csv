@@ -1,0 +1,5 @@
+signal_id,source_document,signal_category,metric_name,metric_value,metric_unit,geopolitical_impact
+SIG-1201,model-parameters.csv,Energy Supply,CAPN Allocated Volume,16.0,terawatt_hours,positive_driver
+SIG-1202,model-parameters.csv,Energy Cost,CAPN Negotiated Price,67.5,eur_per_mwh,negative_friction
+SIG-1203,model-parameters.csv,Infrastructure,Grid Pipeline Expansion,15.0,gigawatts,positive_driver
+SIG-1204,model-parameters.csv,Capital Influx,Global AI Infrastructure CapEx,725.0,usd_billions,positive_driver

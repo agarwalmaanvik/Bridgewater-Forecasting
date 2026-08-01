@@ -1,0 +1,6 @@
+signal_id,source_document,signal_category,metric_name,metric_value,metric_unit,geopolitical_impact
+SIG-701,Delays and Uncertainty BIS.pdf,Export Control Friction,BIS License Review Delay (>180d),56.0,percentage,positive_shift
+SIG-702,Report abstract.pdf,Sovereign Capital Depth,Gulf 7 SWF Total Deployments,119.0,usd_billions,positive_shift
+SIG-703,mbridge.pdf,Financial Decoupling,mBridge Clearing Volume,730.0,usd_billions,positive_shift
+SIG-704,26-research-global-data-center-outlook-new.pdf,Infrastructure Urgency,Global DC Construction Delays (>3mo),57.0,percentage,positive_shift
+SIG-705,Steel SMIC N3 Teardown.txt,Hardware Capabilities,SMIC N+3 Logic Density,295.0,mtr_per_mm2,negative_friction

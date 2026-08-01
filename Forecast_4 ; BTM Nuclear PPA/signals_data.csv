@@ -1,0 +1,4 @@
+signal_id,source_document,signal_category,metric_name,metric_value,metric_unit,geopolitical_impact
+SIG-401,model-parameters.csv,Capital Allocation,Hyperscaler Colocation Premium,28.99,percentage,positive_driver
+SIG-402,model-parameters.csv,Infrastructure Urgency,Stranded Compute Load,17.5,gigawatts,positive_driver
+SIG-403,model-parameters.csv,Financial Friction,Nuclear PPA NPV Requirement,69.8,usd_billions,negative_friction

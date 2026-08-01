@@ -1,0 +1,4 @@
+signal_id,source_document,signal_category,metric_name,metric_value,metric_unit,geopolitical_impact
+SIG-1001,model-parameters.csv,Strategic Reserves,Target Buffer Threshold,1590.0,million_bbl,positive_driver
+SIG-1002,model-parameters.csv,Physical Inventory,Current Base Inventory,1400.0,million_bbl,positive_driver
+SIG-1003,model-parameters.csv,Demand Destruction,EV Substitution Baseline,85.0,million_bbl,positive_driver

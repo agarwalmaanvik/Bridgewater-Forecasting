@@ -1,0 +1,5 @@
+signal_id,source_document,signal_category,metric_name,metric_value,metric_unit,geopolitical_impact
+SIG-1701,model-parameters.csv,Geopolitical Event,Poisson Escalation Rate,2.0,events_per_year,positive_driver
+SIG-1702,model-parameters.csv,Trade Dependency,US Import Dependency (GOES),0.0,percentage,negative_friction
+SIG-1703,model-parameters.csv,Trade Tension,Geopolitical Friction Index,76.0,index,positive_driver
+SIG-1704,model-parameters.csv,Strategic Value,Material Salience,1.0,index,positive_driver

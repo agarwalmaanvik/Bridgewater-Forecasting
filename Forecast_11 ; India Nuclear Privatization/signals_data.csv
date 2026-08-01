@@ -1,0 +1,4 @@
+signal_id,source_document,signal_category,metric_name,metric_value,metric_unit,geopolitical_impact
+SIG-1101,model-parameters.csv,Energy Deficit,National Capacity Gap,91.22,gigawatts,positive_driver
+SIG-1102,model-parameters.csv,Corporate Finance,Deployed Private Capital,0.0,usd_billions,negative_friction
+SIG-1103,model-parameters.csv,State Capacity,Union Budget CapEx,1.2,usd_billions,positive_driver

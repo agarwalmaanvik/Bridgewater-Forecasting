@@ -1,0 +1,5 @@
+signal_id,source_document,signal_category,metric_name,metric_value,metric_unit,geopolitical_impact
+SIG-1901,model-parameters.csv,Macro Debt,Public Debt Baseline,31.68,usd_trillions,negative_friction
+SIG-1902,A091RC1Q027SBEA.csv,Fiscal Drag,Annualized Interest Outlays,1.247,usd_trillions,negative_friction
+SIG-1903,model-parameters.csv,Macro Policy,Long-Run Mean Interest Rate,4.3,percentage,negative_friction
+SIG-1904,model-parameters.csv,Macro Economy,Nominal GDP Baseline,32.475,usd_trillions,positive_driver

@@ -1,0 +1,7 @@
+signal_id,source_document,signal_category,metric_name,metric_value,metric_unit,geopolitical_impact
+SIG-901,Capex FORBES.txt,Capital Allocation,Megacluster Investment Baseline,100.0,usd_billions,positive_driver
+SIG-902,Power Transformer Lead times.txt,Heavy Industry Supply,LPT Manufacturing Backlog,128.0,weeks,negative_friction
+SIG-903,EPC.txt,Bureaucratic Drag,Grid Interconnection Queue Time,72.0,months,negative_friction
+SIG-904,EPC.txt,Labor Deficit,Construction Workforce Shortfall,439000.0,workers,negative_friction
+SIG-905,SEC water.mhtml,Environmental Friction,Campus Cooling Water Requirement,10.0,million_gallons,negative_friction
+SIG-906,DOE Grid report.pdf,Utility Stability,Stressed Grid Peak Shortfall,27.0,percentage,negative_friction

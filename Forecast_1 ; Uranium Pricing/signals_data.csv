@@ -1,0 +1,4 @@
+signal_id,source_document,signal_category,metric_name,metric_value,metric_unit,geopolitical_impact
+SIG-101,uranium-fundamentals.csv,Commodity Supply,Structural Uranium Deficit,60.0,million_lbs,positive_driver
+SIG-102,uranium-price-latest.csv,Market Momentum,Spot Price Annual Drift,4.3,percentage,positive_driver
+SIG-103,Prohibiting Russian Uranium Imports Act.txt,Geopolitical Friction,Russian LEU Waiver Impact,35.0,percentage,positive_driver

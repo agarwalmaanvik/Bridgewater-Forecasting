@@ -1,0 +1,6 @@
+signal_id,source_document,signal_category,metric_name,metric_value,metric_unit,geopolitical_impact
+SIG-801,Sovereign AI Procurement.txt,Hardware Procurement,Sovereign Baseline Compute Cluster,10000.0,npus,positive_driver
+SIG-802,Pytorch to CANN.txt,Software Optimization,Ascend CANN PyTorch Speedup,62.5,percentage,positive_driver
+SIG-803,TORCHTITAN.pdf,Distributed Training,4D Parallelism Acceleration,30.0,percentage,positive_driver
+SIG-804,API Thorttling.txt,Data Scarcity,Web Publisher Crawler Blocking Rate,88.0,percentage,negative_friction
+SIG-805,Clusters.txt,Hardware Stability,Production Cluster MTBF,33.0,hours,negative_friction

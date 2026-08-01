@@ -1,0 +1,17 @@
+metric,value
+B0,-5.00
+N_SIMS,10000
+STD_BIS,8.5
+STD_DC,7.0
+X_BIS_Delay,56.0
+X_SWF_Capital,119.0
+X_mBridge_Trade,730.0
+X_DC_Delay,57.0
+X_Density,295.0
+B_BIS,0.040
+B_SWF,0.010
+B_mBridge,0.001
+B_DC,0.020
+B_Density,0.004
+X_friction,-2.180
+STD_Density,12.0

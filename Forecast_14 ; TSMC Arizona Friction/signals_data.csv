@@ -1,0 +1,5 @@
+signal_id,source_document,signal_category,metric_name,metric_value,metric_unit,geopolitical_impact
+SIG-1401,model-parameters.csv,Human Capital,Specialized Labor Deficit,10000.0,workers_per_year,negative_friction
+SIG-1402,model-parameters.csv,Physical Resource,Lake Mead Water Scarcity,28.5,percentage,negative_friction
+SIG-1403,model-parameters.csv,Grid Delay,High-Voltage Interconnection Queue,48.34,months,negative_friction
+SIG-1404,model-parameters.csv,Manufacturing,Wafer Yield Parity,100.28,percentage,positive_driver

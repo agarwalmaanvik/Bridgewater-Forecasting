@@ -1,0 +1,6 @@
+signal_id,source_document,signal_category,metric_name,metric_value,metric_unit,geopolitical_impact
+SIG-1801,model-parameters.csv,Regulatory Action,BIS Rule Frequency,1.05,actions_per_quarter,positive_driver
+SIG-1802,model-parameters.csv,Corporate Finance,NVDA China Revenue,19.19,percentage,negative_friction
+SIG-1803,model-parameters.csv,Legislative Action,Active AI Export Bills,3.0,count,positive_driver
+SIG-1804,model-parameters.csv,Regulatory Action,Months Since Last Action,4.0,months,negative_friction
+SIG-1805,model-parameters.csv,Diplomacy,Tech Bilateral Meetings,1.0,count,negative_friction

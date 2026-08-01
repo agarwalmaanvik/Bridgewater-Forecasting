@@ -1,0 +1,5 @@
+signal_id,source_document,signal_category,metric_name,metric_value,metric_unit,geopolitical_impact
+SIG-1501,model-parameters.csv,Macro Debt,Gross Federal Debt,39.677,usd_trillions,positive_driver
+SIG-1502,model-parameters.csv,Macro Debt,Gold-to-Debt Coverage Ratio,2.73,percentage,positive_driver
+SIG-1503,model-parameters.csv,Macro Debt,Structural Fiscal Drag,2.939,usd_trillions,positive_driver
+SIG-1504,model-parameters.csv,Physical Accumulation,Central Bank Hoarding Rate,800.0,tonnes_per_year,positive_driver

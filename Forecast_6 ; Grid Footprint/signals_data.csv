@@ -1,0 +1,5 @@
+signal_id,source_document,signal_category,metric_name,metric_value,metric_unit,geopolitical_impact
+SIG-601,model-parameters.csv,Hardware Market,Global AI Chip Market Size,500.0,usd_billions,negative_friction
+SIG-602,model-parameters.csv,Hardware Momentum,Datacenter Compute Surge,82.0,usd_billions,negative_friction
+SIG-603,model-parameters.csv,Software Value,Software Median EV/EBITDA,26.1,multiple,positive_driver
+SIG-604,model-parameters.csv,Capital Drag,Semiconductor IP License Drag,30.0,percentage,positive_driver

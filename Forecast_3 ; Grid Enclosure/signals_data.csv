@@ -1,0 +1,4 @@
+signal_id,source_document,signal_category,metric_name,metric_value,metric_unit,geopolitical_impact
+SIG-301,model-parameters.csv,Supply Chain Friction,Transformer Order Wait Time,120.0,weeks,negative_friction
+SIG-302,model-parameters.csv,Bureaucratic Intervention,Defense Production Act Allocation,0.55,probability,positive_driver
+SIG-303,model-parameters.csv,Material Bottleneck,GOES Steel Backlog,30.0,percentage,negative_friction

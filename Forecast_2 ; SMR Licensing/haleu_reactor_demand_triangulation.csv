@@ -1,0 +1,6 @@
+Developer,Project,Reactor_Type,Fuel_Form,Initial_Core_HALEU_MT,Target_Criticality_Year,HALEU_Source,Criticality_Feasibility_2029,NRC_Licensing_Status
+Kairos Power,Hermes 1 & 2 Testbed,Fluoride Salt High Temp (KP-FHR),TRISO (19.75% U-235),2.0,2026,DOE 21 MT Stockpile Allocation,HIGH (Fully Covered by Stockpile),CP Issued (Dec 2023 & Nov 2024)
+Oklo Inc.,Aurora Powerhouse,Fast Neutron Microreactor,U-10Zr Metal (19.75% U-235),2.5,2027,INL EBR-II Recovery + Centrus LOI,HIGH (Low Tonnage / LOI Signed),COLA Review Ongoing
+Abilene Christian Univ,MSRR,Molten Salt Research,FLiBe Liquid Salt (19.75% U-235),0.2,2026,DOE Stockpile Allocation,HIGH (Micro-tonnage Covered),CP Issued (Sept 2024)
+TerraPower,Natrium Demonstration,Sodium Fast Reactor (SFR),U-10Zr Metal (19.75% U-235),15.0,2030,DOE Stockpile + Centrus + Framatome,MODERATE (Pushed to 2030 due to fuel lag),"CP Review Ongoing (Kemmerer, WY)"
+X-energy,Xe-100 (4-pack),Pebble Bed HTGR,TRISO-X (15.5% U-235),12.0,2029,DOE Stockpile + TRISO-X / Centrus,MODERATE-HIGH (Requires 2028-2029 Ramp),Pre-licensing / Dow Texas Site

@@ -1,0 +1,24 @@
+Design_Name,Developer,Country,Power_MWe,Reactor_Type,Status
+VOYAGER (NuScale Power Module),NuScale Power,United States,77,iPWR (Light Water),NRC Certified (50 MWe) / Licensed
+BWRX-300,GE Hitachi Nuclear Energy,United States,300,BWR (Light Water),"Under Construction (Darlington, Canada)"
+AP300,Westinghouse Electric Co.,United States,300,PWR (Light Water),Pre-licensing (US NRC / UK GDA)
+SMR-300,Holtec International,United States,300,PWR (Light Water),Pre-licensing (Palisades site planned)
+Aurora Powerhouse,Oklo Inc.,United States,15,Fast Neutron (Liquid Metal),NRC Combined License Application
+Xe-100,X-energy,United States,80,HTGR (Pebble Bed Gas-Cooled),ARDP Awarded / Dow Texas Deployment
+Natrium,TerraPower & GE Hitachi,United States,345,SFR (Sodium Fast Reactor),"Under Construction (Kemmerer, WY)"
+Hermes / KP-FHR,Kairos Power,United States,35,FHR (Fluoride Salt High Temp),NRC Construction Permit Approved
+eVinci,Westinghouse Electric Co.,United States,5,Microreactor (Heat Pipe),DOE Front-End Engineering Design
+KLT-40S,OKBM Afrikantov / Rosatom,Russia,70,PWR (Floating Power Unit),Operational (Akademik Lomonosov)
+RITM-200,OKBM Afrikantov / Rosatom,Russia,50,iPWR (Marine Icebreaker),Operational (Arktika-class Icebreakers)
+RITM-200N,OKBM Afrikantov / Rosatom,Russia,55,iPWR (Land-based SMR),Under Construction (Yakutia)
+SHELF-M,NIKIET / Rosatom,Russia,10,Micro-iPWR,Detailed Design / Soviny Log Site
+BREST-OD-300,NIKIET / Rosatom,Russia,300,Lead Fast Reactor (LFR),Under Construction (Seversk)
+Linglong One (ACP100),CNNC,China,125,iPWR (Light Water),"Under Construction (Changjiang, Hainan)"
+HTR-PM,INET / Huaneng / CNNC,China,210,HTGR (High Temp Gas-Cooled),Commercial Operation (Shidaowan)
+CAP200,SNERDI / SPIC,China,200,PWR (Light Water),Detailed Design
+NUWARD,EDF / TechnicAtome,France,340,PWR (iPWR Twin Unit),Basic Design Optimization
+Jimmy,Jimmy Energy,France,20,HTGR (Industrial Heat),ASN Pre-licensing Review
+Rolls-Royce SMR,Rolls-Royce SMR Ltd,United Kingdom,470,PWR (3-loop Light Water),UK GDA Step 2 Completed
+IMSR400,Terrestrial Energy,Canada,195,Integral Moltex Salt Reactor,CNSC Vendor Design Review Phase 2
+SMART,KAERI / Saudi Arabia RNSD,South Korea,100,iPWR (Light Water),Standard Design Approval (SDA)
+CAREM-25,CNEA,Argentina,32,iPWR (Integral PWR),"Under Construction (Lima, Buenos Aires)"

@@ -1,0 +1,4 @@
+signal_id,source_document,signal_category,metric_name,metric_value,metric_unit,geopolitical_impact
+SIG-501,model-parameters.csv,Capital Allocation,Base Physical Infrastructure Split,51.78,percentage,positive_driver
+SIG-502,model-parameters.csv,Market Momentum,CapEx Structural Annual Drift,8.0,percentage,positive_driver
+SIG-503,model-parameters.csv,Volumetric Friction,CapEx Stochastic Volatility,20.0,percentage,negative_friction

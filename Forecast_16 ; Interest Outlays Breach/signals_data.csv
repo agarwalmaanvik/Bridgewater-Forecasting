@@ -1,0 +1,5 @@
+signal_id,source_document,signal_category,metric_name,metric_value,metric_unit,geopolitical_impact
+SIG-1601,model-parameters.csv,Macro Debt,Treasury Annual Rollover,16.0,usd_trillions,positive_driver
+SIG-1602,model-parameters.csv,Macro Policy,Federal Reserve Rate Cuts,0.0,bps,positive_driver
+SIG-1603,model-parameters.csv,Deficit Structure,Core Deficit Base,1.2,usd_trillions,positive_driver
+SIG-1604,model-parameters.csv,Monetary Relief,Intervention Dampener,-0.665,coefficient,negative_friction

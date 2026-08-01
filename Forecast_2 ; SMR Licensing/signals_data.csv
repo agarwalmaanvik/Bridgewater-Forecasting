@@ -1,0 +1,4 @@
+signal_id,source_document,signal_category,metric_name,metric_value,metric_unit,geopolitical_impact
+SIG-201,smr-model-parameters.csv,Regulatory Friction,NRC Review Schedule Delay,45.8,months,negative_friction
+SIG-202,reactors-operating.csv,Historical Precedent,Average AP1000 Build Time,12.0,years,negative_friction
+SIG-203,smr_detailed_designs.csv,Capital Variance,FOAK SMR Cost Overrun,2.2,usd_billions,negative_friction
